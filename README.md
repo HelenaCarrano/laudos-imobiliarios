@@ -17,3 +17,8 @@ Projeto de organização e acompanhamento de avaliações imobiliárias.
 - Um controle de documentos para identificar fontes e evitar duplicatas.
 
 As minutas, os documentos de origem e o índice detalhado são mantidos no acervo com acesso controlado.
+
+## Guias
+
+- [O que aprendemos](APRENDIZADOS.md): regras, amostra, conta, revisão e erros a evitar.
+- [Documentos para o laudo](CHECKLIST-DOCUMENTOS.md): o que pedir para cada imóvel.
